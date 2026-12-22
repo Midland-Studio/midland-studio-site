@@ -1,14 +1,14 @@
 /* ==========================================================================
-   Midland Studio — shared stylesheet
+   Midland Studio: shared stylesheet
    Palette: White (space) · Cardinal Red (action) · Antique Gold (accent) · Charcoal (contrast)
    Swap the brand name/colors in :root and the header/footer to rebrand.
    ========================================================================== */
 
 :root {
   /* Core palette */
-  --red: #c8102e;        /* cardinal red — action */
+  --red: #c8102e;        /* cardinal red: action */
   --red-dark: #9c0c23;   /* hover / deeper red */
-  --gold: #c9a227;       /* antique gold — accent */
+  --gold: #c9a227;       /* antique gold: accent */
   --gold-soft: #e7d9a3;  /* light gold for tints */
   --charcoal: #1a1a1a;   /* text + dark bands */
   --charcoal-2: #242424; /* raised dark surfaces */
@@ -306,7 +306,7 @@ footer .brand b { color: var(--gold); }
 }
 
 /* ==========================================================================
-   Growth Partner / Our Work  — black band with a rotating wheel of live sites
+   Growth Partner / Our Work: black band with a rotating wheel of live sites
    ========================================================================== */
 .partner { background:#0a0a0a; color:#e9e9e9; position:relative; overflow:hidden; }
 .partner::before { content:""; position:absolute; inset:0; pointer-events:none;
@@ -368,7 +368,7 @@ footer .brand b { color: var(--gold); }
 }
 
 /* ==========================================================================
-   What We Do — auto-scrolling marquee of tall photo-background service cards
+   What We Do: auto-scrolling marquee of tall photo-background service cards
    ========================================================================== */
 .svc { background:#080808; color:#eee; position:relative; overflow:hidden; }
 .svc .eyebrow { color:var(--gold); }
@@ -439,7 +439,7 @@ a.svc-card { text-decoration:none; color:inherit; -webkit-user-drag:none; user-s
 
 
 /* ==========================================================================
-   Request form (Pricing page) — Web3Forms
+   Request form (Pricing page): Web3Forms
    ========================================================================== */
 .req-form { max-width:720px; margin:44px auto 0; background:#fff; border:1px solid var(--line);
   border-radius:var(--radius-lg); padding:34px 32px; box-shadow:var(--shadow-sm); text-align:left; }
